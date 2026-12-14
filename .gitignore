@@ -1,0 +1,13 @@
+.ipynb_checkpoints
+checkpoints/
+data/
+logs/
+
+__pycache__/
+*.pyc
+
+.env/
+.venv/
+env/
+venv/
+.env

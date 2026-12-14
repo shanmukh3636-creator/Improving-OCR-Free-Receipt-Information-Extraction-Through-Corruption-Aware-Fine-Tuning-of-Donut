@@ -1,0 +1,9 @@
+test set,model,micro_f1,mean_f1,exact_match,edit_dist,total_acc
+clean (100),modelA,82.22,83.02,33.0,8.39,87.37
+clean (100),modelB,80.38,81.59,30.0,10.5,92.63
+single corruptions (1000),modelA,76.46,76.25,27.3,11.99,82.11
+single corruptions (1000),modelB,77.29,78.93,26.8,10.79,90.0
+mixed (100),modelA,74.81,74.84,26.0,14.37,81.05
+mixed (100),modelB,76.07,78.1,27.0,10.71,87.37
+all corrupted (1100),modelA,76.31,76.12,27.18,12.21,82.01
+all corrupted (1100),modelB,77.18,78.85,26.82,10.79,89.76
